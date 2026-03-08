@@ -113,7 +113,7 @@ else:
     )
 
     # 🔵 NEW: save database to disk
-    vectorstore.persist()
+    #vectorstore.persist()
 
 # retriever
 retriever = vectorstore.as_retriever(
