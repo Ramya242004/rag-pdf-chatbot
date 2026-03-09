@@ -25,3 +25,9 @@ venv/
 
 .DS_Store
 Thumbs.db
+
+venv/
+.env
+*.sqlite3
+*.bin
+__pycache__/
